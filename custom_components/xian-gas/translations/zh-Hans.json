@@ -1,0 +1,83 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "西安秦华天然气",
+        "description": "请填入秦华燃气 API 所需参数",
+        "data": {
+          "card_id": "卡号 (cardId)",
+          "user_name": "用户名 (userName)",
+          "user_id": "用户ID (userId)",
+          "token_s_meter_read": "TokenS - meterRead",
+          "token_s_fulse_benyue": "TokenS - getFulseAnalysis(本月)",
+          "token_s_fulse_shangyue": "TokenS - getFulseAnalysis(上月)",
+          "token_s_search_sellgas": "TokenS - searchSellgas",
+          "refresh_hour": "刷新时间 - 小时 (0-23)",
+          "refresh_minute": "刷新时间 - 分钟 (0-59)"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "该集成已配置"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "基础配置",
+        "description": "修改秦华燃气 API 参数和刷新时间",
+        "data": {
+          "card_id": "卡号 (cardId)",
+          "user_name": "用户名 (userName)",
+          "user_id": "用户ID (userId)",
+          "token_s_meter_read": "TokenS - meterRead",
+          "token_s_fulse_benyue": "TokenS - getFulseAnalysis(本月)",
+          "token_s_fulse_shangyue": "TokenS - getFulseAnalysis(上月)",
+          "token_s_search_sellgas": "TokenS - searchSellgas",
+          "refresh_hour": "刷新时间 - 小时 (0-23)",
+          "refresh_minute": "刷新时间 - 分钟 (0-59)"
+        }
+      },
+      "devices": {
+        "title": "燃气分配设备",
+        "description": "配置参与燃气分配的设备，每行一个设备。格式：JSON 数组，每个元素包含 entity（实体ID）和 name（自定义名称）\n\n示例：\n[{\"entity\": \"switch.youyanji\", \"name\": \"燃气灶\"}, {\"entity\": \"switch.reshuiqi\", \"name\": \"热水器\"}]",
+        "data": {
+          "allocation_devices": "设备列表（JSON 格式）"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "gas_balance": {
+        "name": "燃气余额"
+      },
+      "gas_data": {
+        "name": "燃气数据"
+      },
+      "gas_jiaofei": {
+        "name": "燃气缴费记录"
+      },
+      "gas_price": {
+        "name": "燃气单价"
+      },
+      "gas_total": {
+        "name": "燃气合计用量"
+      },
+      "gas_benyue": {
+        "name": "燃气本月用量"
+      },
+      "gas_shangyue": {
+        "name": "燃气上月用量"
+      },
+      "gas_today_usage": {
+        "name": "今日用气量"
+      }
+    },
+    "button": {
+      "refresh": {
+        "name": "手动刷新"
+      }
+    }
+  }
+}

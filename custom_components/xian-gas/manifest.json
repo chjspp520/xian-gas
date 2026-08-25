@@ -1,0 +1,11 @@
+{
+  "domain": "xian_gas",
+  "name": "西安秦华天然气",
+  "codeowners": ["@homeassistant"],
+  "config_flow": true,
+  "dependencies": ["recorder"],
+  "documentation": "",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "1.0.0"
+}
